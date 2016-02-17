@@ -1,4 +1,8 @@
 # -CESA-
+
+## Aşağıdaki Formu kopyala yapıştır yapıp, forumdan pm ile gönderiniz.
+
+
 **CESA** Ücretsiz Eğitim Planı
 
 
@@ -18,6 +22,9 @@
 14. Fitness salonu kullanıcısı bu kullanma taahhütnamesini imzalayarak tüm kuralları peşinen kabul etmiş olmaktadır. Fitness salonu kullanıcısı kurallara uymadığı takdirde hakkında oluşabilecek hukuki ceza davalarını ve Mahkemelerin vereceği kararları itirazsız kabul edip maddi manevi zararları tazmin etmek zorundadır.
 
 Salon Kullanıcısının:
+
 Adı-Soyadı:
+
 Tarih     :
+
 İmza      :
